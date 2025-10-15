@@ -1,0 +1,54 @@
+/* General Navbar Styling */
+.navbar {
+  top: -20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 6px;
+  background-color: #f3f6e4;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Fixed Navbar Position for Banner Page */
+.fixed-navbar {
+  position: fixed;
+  width: 100%;
+  top: 100;
+  z-index: 1000;
+}
+
+/* Logo Styling */
+.logo h1 {
+  font-size: 18px;
+  color: #4CAF50;
+  transition: color 0.3s;
+}
+
+/* Nav Links Styling */
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 5px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #fff;
+  background-color: #4CAF50;
+}
+
+.nav-links a.active {
+  color: #fff;
+  background-color: #a6db55;
+}

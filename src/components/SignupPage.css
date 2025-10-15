@@ -1,0 +1,128 @@
+.signup-page {
+  background-image: url('../assets/images/signbg.jpeg'); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.form-container {
+  background: rgba(255, 255, 255, 0.95); 
+  border-radius: 15px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  padding: 40px;
+  width: 100%;
+  max-width: 400px; 
+  text-align: center;
+  transform: translateY(0);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.form-container:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4); 
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  font-size: 15px;
+  color: #555;
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #151212;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+input:focus, select:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 10px rgba(76, 175, 80, 0.2);
+  background-color: #fefefe;
+  outline: none;
+}
+
+.styled-button {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(45deg, #4CAF50, #388E3C);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 5px 20px rgba(76, 175, 80, 0.3);
+  transition: background 0.4s ease, transform 0.2s ease, box-shadow 0.4s ease;
+  animation: fadeIn 1.2s ease-out forwards;
+}
+
+.styled-button:hover {
+  background: linear-gradient(45deg, #388E3C, #2E7D32);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(76, 175, 80, 0.4);
+}
+
+.styled-button:active {
+  transform: translateY(2px);
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.03); }
+}
+
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.styled-button-next {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: rgb(43, 49, 229);
+  background: linear-gradient(45deg, #007bff, #0056b3); /* Blue gradient */
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 5px 20px rgba(0, 123, 255, 0.3); /* Blue shadow */
+  transition: background 0.4s ease, transform 0.2s ease, box-shadow 0.4s ease;
+  animation: fadeIn 1.2s ease-out forwards;
+}
+
+.styled-button-next:hover {
+  background: linear-gradient(45deg, #0056b3, #004085); /* Darker blue on hover */
+  transform: translateY(-4px);
+  box-shadow: 0 5px 20px rgba(0, 0, 139, 0.3); /* Darker shadow on hover */
+}
+
+.styled-button-next:active {
+  transform: translateY(2px);
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+

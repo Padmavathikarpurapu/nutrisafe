@@ -1,0 +1,127 @@
+/* General Layout */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  width: 250px;
+  background-color: #2e3b4e;
+  color: #fff;
+  padding: 20px;
+  height: 100vh;
+  position: fixed;
+}
+
+.sidebar header h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar nav ul li {
+  margin: 10px 0;
+}
+
+.sidebar nav ul li button {
+  width: 100%;
+  background: none;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  text-align: left;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.3s ease;
+}
+
+.sidebar nav ul li button:hover,
+.sidebar nav ul li button.active {
+  background-color: #1f2a3a;
+}
+
+/* Main Content Styling */
+.main-content {
+  margin-left: 270px;
+  padding: 20px;
+  width: calc(100% - 270px);
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Progress Section */
+.progress-section {
+  margin-top: 20px;
+}
+
+.progress-item {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.progress-item h3 {
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.progress-bar {
+  background-color: #e0e0e0;
+  border-radius: 25px;
+  height: 20px;
+  margin: 15px 0;
+  width: 100%;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 25px;
+  text-align: center;
+}
+
+/* Chart Container */
+.chart-container {
+  margin-top: 20px;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.chart-container h4 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+
+/* Back Button Styling */
+.back-button-container {
+  text-align: left;
+  padding: 10px;
+}
+
+.sidebar .back-button {
+  background-color: #e74c3c;
+  font-size: 18px;
+  text-align: center;
+}
+
+.sidebar .back-button:hover {
+  background-color: #c0392b;
+}

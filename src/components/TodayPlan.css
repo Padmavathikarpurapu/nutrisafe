@@ -1,0 +1,112 @@
+/* TodayPlan.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f9;
+    color: #333;
+}
+
+/* Header styling */
+header {
+    background: linear-gradient(135deg, #23d98b, #3aa0e7);
+    padding: 15px;
+    color: #ffffff;
+    text-align: center;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Navigation bar styling */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 8px 0;
+}
+
+nav a {
+    background-color: #ffffff;
+    color: #23d98b;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav a:hover {
+    background-color: #23d98b;
+    color: #ffffff;
+    transform: scale(1.05);
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Plan section styling */
+.plan-section {
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.08);
+    width: 90%;
+    max-width: 700px;
+    text-align: center;
+}
+
+.plan-section h2 {
+    font-size: 20px;
+    color: #3aa0e7;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Meal sections styling */
+.meal {
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #f7fafc;
+    border-radius: 6px;
+    border-left: 4px solid #23d98b;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.meal h3 {
+    font-size: 16px;
+    color: #23d98b;
+    margin: 0;
+    font-weight: 600;
+}
+
+.meal p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Footer styling */
+footer {
+    background: linear-gradient(135deg, #3aa0e7, #23d98b);
+    color: #ffffff;
+    padding: 12px;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 20px;
+    border-radius: 8px 8px 0 0;
+}
+
+/* Hover effect for footer */
+footer:hover {
+    background: linear-gradient(135deg, #23d98b, #3aa0e7);
+}

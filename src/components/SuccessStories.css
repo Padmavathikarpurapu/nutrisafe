@@ -1,0 +1,87 @@
+/* src/components/SuccessStories.css */
+
+.success-stories-container {
+    padding: 80px 20px;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.story-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+    margin-top: 40px;
+    max-width: 1200px;
+    width: 100%;
+    justify-items: center; 
+}
+
+.story-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 320px;
+    max-width: 100%;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.story-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.story-image {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.story-image:hover {
+    transform: scale(1.08);
+}
+
+.story-title {
+    color: #333333;
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.story-description {
+    color: #555555;
+    font-size: 1em;
+    line-height: 1.6em;
+    margin: 10px 0;
+    text-align: justify;
+}
+
+strong {
+    color: #333333;
+}
+
+
+@media (max-width: 1024px) {
+    .story-cards {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+
+@media (max-width: 768px) {
+    .story-cards {
+        grid-template-columns: 1fr; 
+    }
+
+    .story-card {
+        width: 100%;
+        margin: 0 auto;
+    }
+}
